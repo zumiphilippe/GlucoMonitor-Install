@@ -1,0 +1,15 @@
+{
+  "name": "GlucoMonitor",
+  "version": "1.0",
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        {
+          "path": "GlucoMonitor_V1_Stable.bin",
+          "offset": 0
+        }
+      ]
+    }
+  ]
+}
