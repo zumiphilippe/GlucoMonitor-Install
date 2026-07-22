@@ -4,18 +4,48 @@
     <meta charset="UTF-8">
     <title>Installation GlucoMonitor</title>
     <style>
-        body { font-family: Arial, sans-serif; text-align: center; margin-top: 50px; }
-        .container { max-width: 600px; margin: auto; padding: 20px; border: 1px solid #ccc; border-radius: 10px; background-color: #f9f9f9; }
+        body { font-family: Arial, sans-serif; margin-top: 30px; background-color: #f0f2f5; color: #333; }
+        .container { max-width: 700px; margin: auto; padding: 30px; border-radius: 12px; background-color: #ffffff; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+        h1 { text-align: center; color: #2c3e50; }
+        .install-box { text-align: center; padding: 20px; background-color: #e8f4fd; border-radius: 8px; margin-bottom: 30px; }
+        .step-title { color: #2980b9; font-weight: bold; margin-top: 25px; border-bottom: 2px solid #ecf0f1; padding-bottom: 5px;}
+        ol { line-height: 1.6; }
     </style>
 </head>
 <body>
     <div class="container">
-        <h1>Installation du GlucoMonitor</h1>
-        <p>1. Branchez votre boîtier à l'ordinateur via USB.</p>
-        <p>2. Cliquez sur le bouton ci-dessous, sélectionnez votre port USB et laissez l'installation se faire toute seule.</p>
-        <br>
-        <script type="module" src="https://unpkg.com/esp-web-tools@10/dist/web/install-button.js?module"></script>
-        <esp-web-install-button manifest="manifest.json"></esp-web-install-button>
+        <h1>⚙️ Installation du GlucoMonitor</h1>
+        
+        <div class="install-box">
+            <p><strong>1. Branchez votre boîtier à l'ordinateur via USB.</strong></p>
+            <p>2. Cliquez sur Connecter, choisissez le port <strong>USB UART</strong> (ou Serial), et patientez jusqu'à 100%.</p>
+            <br>
+            <script type="module" src="https://unpkg.com/esp-web-tools@10/dist/web/install-button.js?module"></script>
+            <esp-web-install-button manifest="manifest.json"></esp-web-install-button>
+        </div>
+
+        <h2>📖 Guide de Démarrage</h2>
+        
+        <div class="step-title">Étape 1 : Langue et Heure</div>
+        <ol>
+            <li>Appuyez sur le <strong>bouton rouge</strong> pour déverrouiller l'écran.</li>
+            <li>Glissez l'écran vers la <strong>droite</strong> pour choisir votre langue, puis revenez vers la gauche.</li>
+            <li>Vérifiez que le fuseau horaire est sur <strong>"Central Europe"</strong>.</li>
+        </ol>
+
+        <div class="step-title">Étape 2 : Connexion Internet</div>
+        <ol start="4">
+            <li>Glissez l'écran vers la <strong>gauche</strong> et touchez <strong>Wi-Fi</strong>.</li>
+            <li>Sélectionnez votre réseau, entrez votre mot de passe et validez. <em>(Le boîtier va redémarrer)</em>.</li>
+        </ol>
+
+        <div class="step-title">Étape 3 : Liaison du capteur</div>
+        <ol start="6">
+            <li>Appuyez sur le <strong>bouton rouge</strong>. Pendant le chargement, glissez vers la <strong>droite</strong>.</li>
+            <li>Allez dans <strong>Compte</strong> et choisissez <strong>Dexcom</strong> ou <strong>Freestyle</strong>.</li>
+            <li>Entrez vos identifiants et appuyez sur <strong>Tester</strong>.</li>
+            <li><em>Le boîtier redémarre et votre glycémie s'affiche !</em></li>
+        </ol>
     </div>
 </body>
 </html>
